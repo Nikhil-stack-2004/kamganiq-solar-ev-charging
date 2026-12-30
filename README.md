@@ -1,5 +1,7 @@
 # Kamganiq Energy — Petrol Pump Co-Located Solar EV Charging Platform
 
+**Live Investor Demo:** https://nikhil-stack-2004.github.io/kamganiq-solar-ev-charging/
+
 **Kamganiq Energy** transforms existing petrol pump forecourts into **solar-powered EV fast-charging hubs** through a capital-light **15-year land-lease + dealer revenue-share model**—eliminating greenfield land acquisition while maintaining strict **PESO / NFPA 30A / ATEX Zone 2** hazardous-area separation.
 
 This repository is the complete **Investor Data Room + Interactive Web Simulator + Engineering Suite + 8,760-Hour Python Model**.
